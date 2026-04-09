@@ -1,6 +1,6 @@
-# 📰 Fake News Detection using NLP & Machine Learning
+# Fake News Detection using NLP & Machine Learning
 
-## 📌 Overview
+## Overview
 
 This project focuses on building a machine learning model to classify news articles as **real** or **fake** using Natural Language Processing (NLP) techniques.
 
@@ -13,7 +13,7 @@ These were combined, cleaned, and processed to train and evaluate multiple model
 
 ---
 
-## 🎯 Objectives
+## Objectives
 
 * Preprocess raw text data for NLP tasks
 * Handle real-world data issues (encoding, noise, inconsistencies)
@@ -22,7 +22,7 @@ These were combined, cleaned, and processed to train and evaluate multiple model
 
 ---
 
-## 📂 Dataset
+## Dataset
 
 The dataset contains:
 
@@ -30,7 +30,7 @@ The dataset contains:
 * `text`: full article content
 * `subject`: category of the article (analyzed but not primarily used for training)
 
-### 🔧 Data Preparation
+### Data Preparation
 
 * Combined `title` and `text` into a single feature: `content`
 * Added labels:
